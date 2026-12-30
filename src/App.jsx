@@ -79,7 +79,7 @@ export default function App() {
       <style>{css}</style>
 
       <nav>
-        <b>Superior Student Portal</b>
+        <b>Student GPA Portal</b>
         <a href="#subjects">Subjects</a>
         <a href="#chart">Grade chart</a>
         <a href="#planner">Planner</a>
@@ -93,7 +93,7 @@ export default function App() {
       >
         <div>
           <p>{greeting}{data.student ? `, ${data.student}` : ''}!</p>
-          <h1>Superior Student Portal</h1>
+          <h1>Student GPA Portal</h1>
           <p>{now.toDateString()}, {now.toLocaleTimeString()}</p>
           <input aria-label="Your name" placeholder="Type your name" value={data.student || ''} onChange={(e) => set('student', e.target.value)} />
           <p className="chips">
